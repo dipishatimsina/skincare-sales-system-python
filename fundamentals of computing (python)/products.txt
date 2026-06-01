@@ -1,0 +1,4 @@
+Vitamin C Serum, Garnier, 124, 1000, France, facecare
+Skin Cleanser, Cetaphil, 118, 250, Switzerland, facecare
+Sunscreen, Aqualogica, 434, 350, India, facecare
+Anti-Dandruff Oil, Head&Shoulder, 127, 300, USA, Haircare
